@@ -1,0 +1,29 @@
+{
+  "name": "Spirez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Sprz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SPIREZ",
+  "knobs": [
+    { "parameter": 1, "label": "Length" },
+    { "parameter": 2, "label": "Freq" },
+    { "parameter": 4, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Filter" },
+    { "parameter": 3, "label": "Mode" },
+    { "parameter": 7, "label": "Stretch" }
+  ],
+  "file32": "VST/spirez-arm32.so",
+  "file64": "VST/spirez-arm64.so",
+  "description": "A stereo reverberant filter: short micro loops feed a cathedral reverb, with a resonant low-pass woven through both that you set by hand (left and right move opposite ways), play with your picking, or leave to a slow panning LFO. Stretch slows the whole machine to half speed, an octave down, with a tape-style bend. Length, Frequency, Mix, Filter and eight scenes on the face, and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
